@@ -1,0 +1,4 @@
+default-channels = [
+    "https://pypi.tuna.tsinghua.edu.cn/simple",
+    "forge",
+]

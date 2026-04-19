@@ -1,0 +1,18 @@
+[workspace]
+authors = ["kleikli <unreading@users.noreply.github.com>"]
+channels = ["conda-forge"]
+name = "pytorch"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+scanpy = ">=1.11.0,<2"
+omicverse = ">=1.7.7,<2"
+scvi-tools = ">=1.4.0,<2"
+pertpy = ">=1.0.2,<2"
+scvelo = ">=0.3.3,<0.4"
+scikit-image = ">=0.25.0,<0.26"
+python = "3.11.*"
+requests = ">=2.32.5,<3"
